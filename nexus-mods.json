@@ -1,0 +1,16 @@
+{
+  "_comment": "Nexus Mods page (mod_id) and the MAIN file each release replaces (file_id), per module folder. Used by .github/workflows/release-nexus.yml. The separate v1.3.15 files (AlternateStart 69128, ManorLord 69017) are not updated by the workflow.",
+  "AlternateStart":      { "mod_id": 13795, "file_id": 69127 },
+  "CompanionDefense":    { "mod_id": 11034, "file_id": 58570 },
+  "CompanionHotswap":    { "mod_id": 10968, "file_id": 66533 },
+  "DuelCompanions":      { "mod_id": 11020, "file_id": 68428 },
+  "FieldFortifications": { "mod_id": 13243, "file_id": 68002 },
+  "LoadoutPresets":      { "mod_id": 11042, "file_id": 58604 },
+  "ManorLord":           { "mod_id": 12040, "file_id": 68943 },
+  "MovingDismount":      { "mod_id": 11106, "file_id": 59171 },
+  "ReserveSliderLimit":  { "mod_id": 11021, "file_id": 68533 },
+  "RoyalHeirStart":      { "mod_id": 11082, "file_id": 58759 },
+  "StrategicCampaignAI": { "mod_id": 11440, "file_id": 69544 },
+  "TroopHealthBars":     { "mod_id": 11087, "file_id": 61522 },
+  "WeaponDurability":    { "mod_id": 11486, "file_id": 62744 }
+}

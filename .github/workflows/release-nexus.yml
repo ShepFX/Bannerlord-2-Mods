@@ -1,0 +1,77 @@
+# Publish one mod to its Nexus Mods page as a new version of its main file.
+#
+# Run it from the Actions tab: "Release to Nexus Mods" -> Run workflow -> pick the mod.
+# It packages what is committed (SubModule.xml version, the built DLLs, GUI/ModuleData, no sources),
+# uploads it over the main file listed in nexus-mods.json, archives the previous version, sets the
+# mod's page version, and posts the newest CHANGELOG section. Tick "dry run" to only build the zip.
+#
+# Needs the repository secret NEXUS_API_KEY (Nexus Mods -> Site preferences -> API keys).
+# Build and commit the mod (bin/Win64_Shipping_Client) and bump its SubModule.xml version first.
+name: Release to Nexus Mods
+
+on:
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: Mod to release
+        required: true
+        type: choice
+        options:
+          - AlternateStart
+          - CompanionDefense
+          - CompanionHotswap
+          - DuelCompanions
+          - FieldFortifications
+          - LoadoutPresets
+          - ManorLord
+          - MovingDismount
+          - ReserveSliderLimit
+          - RoyalHeirStart
+          - StrategicCampaignAI
+          - TroopHealthBars
+          - WeaponDurability
+      dry_run:
+        description: Dry run (build the zip only, don't upload)
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nexus-${{ inputs.mod }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Package
+        id: pkg
+        env:
+          MOD: ${{ inputs.mod }}
+        run: python3 tools/package_mod.py "$MOD" dist
+
+      - name: Keep the zip as a run artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.mod }}-v${{ steps.pkg.outputs.version }}
+          path: ${{ steps.pkg.outputs.zip }}
+
+      - name: Upload to Nexus Mods
+        if: ${{ !inputs.dry_run }}
+        uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2 # v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUS_API_KEY }}
+          mod_id: ${{ steps.pkg.outputs.mod_id }}
+          file_id: ${{ steps.pkg.outputs.file_id }}
+          filename: ${{ steps.pkg.outputs.zip }}
+          version: ${{ steps.pkg.outputs.version }}
+          display_name: ${{ inputs.mod }} v${{ steps.pkg.outputs.version }}
+          description: For Mount & Blade II Bannerlord v${{ steps.pkg.outputs.game }}.
+          changelog: ${{ steps.pkg.outputs.changelog }}
+          archive_existing_version: true
+          update_mod_version: true

@@ -31,3 +31,11 @@ Intermediate build folders such as `src/obj` are intentionally excluded.
 ## Build Notes
 
 Projects target `.NET Framework 4.7.2` and reference Bannerlord assemblies from a local Steam install. If your Bannerlord path differs, update the `BannerlordPath` property in the relevant `.csproj`.
+
+## Releasing to Nexus Mods
+
+`.github/workflows/release-nexus.yml` publishes one mod as a new version of its main file on Nexus Mods
+(IDs in `nexus-mods.json`). Build the mod, commit its DLLs and the new `SubModule.xml` version, push,
+then run **Actions → Release to Nexus Mods** and pick the mod (tick *dry run* to only build the zip).
+The newest `CHANGELOG` section becomes the Nexus changelog. Needs the repository secret `NEXUS_API_KEY`.
+`tools/package_mod.py <Mod> <out-dir>` builds the same zip locally.
