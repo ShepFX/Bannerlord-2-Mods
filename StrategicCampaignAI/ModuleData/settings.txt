@@ -19,9 +19,9 @@
 # EnableStrategicOrders = false
 
 # AI lords leaving extra troops to a garrison that is genuinely under threat.
-# Now answered through SettlementGarrisonModel.FindNumberOfTroopsToLeaveToGarrison,
-# so the engine performs the transfer. The old version mutated rosters directly
-# and was the cause of a hard crash; nothing touches a roster now.
+# Since Bannerlord v1.5 this raises a threatened weak fief's garrison size limit,
+# so lords passing through top it up themselves. The old version mutated rosters
+# directly and was the cause of a hard crash; nothing touches a roster now.
 # EnableGarrisonReinforcement = true
 
 # Armies abandoning a siege they are clearly losing.
@@ -207,7 +207,7 @@ VerboseLogging = true
 # SiegeAbandonReliefRatio = 1.6
 # SiegeAbandonMultiplier = 0.08
 
-# Extra troops an AI lord will leave to a threatened, weak garrison.
+# Extra garrison size a threatened, weak AI fief gets (lords passing through fill it).
 # GarrisonReinforcementBonus = 18
 
 # ------------------------------------------------------ raid and consolidation

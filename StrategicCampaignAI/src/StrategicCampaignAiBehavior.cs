@@ -81,7 +81,7 @@ public sealed class StrategicCampaignAIBehavior : CampaignBehaviorBase
         StrategicAiLog.Write("wrapping: target score " + BaseName(models?.TargetScoreCalculatingModel) +
                              ", party AI " + BaseName(models?.MobilePartyAIModel) +
                              ", army " + BaseName(models?.ArmyManagementCalculationModel) +
-                             ", garrison " + BaseName(models?.SettlementGarrisonModel));
+                             ", garrison size " + BaseName(models?.PartySizeLimitModel));
     }
 
     /// <summary>The model ours wraps, or who replaced ours if another mod registered after us.</summary>

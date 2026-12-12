@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5.1
+
+Updated for Bannerlord v1.5.7. No gameplay changes; existing saves are safe. The v1.3.15 download is unchanged.
+
 ## v1.5.0
 
 Also available for Bannerlord v1.3.15 as a separate download (`ManorLord-v1.5.0-for-Bannerlord-1.3.15`),

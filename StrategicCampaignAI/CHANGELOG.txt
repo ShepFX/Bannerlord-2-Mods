@@ -1,3 +1,21 @@
+Strategic Campaign AI - v0.4.0
+==============================
+
+Requires Mount & Blade II: Bannerlord v1.5.7. Works with or without War Sails.
+
+
+Changes
+-------
+- Updated for Bannerlord v1.5.7.
+- Garrison support reworked for v1.5. The game now decides by itself how many
+  troops a lord leaves in a fief, so the mod can no longer answer that
+  directly. Instead, a weak AI fief with enemy lords nearby (or under siege)
+  gets a higher garrison limit (GarrisonReinforcementBonus, default 18), and
+  lords passing through fill it themselves. The fief's garrison tooltip shows
+  it as "Fief under threat". Still no Harmony, and no roster is ever touched
+  by the mod. EnableGarrisonReinforcement = false turns it off as before.
+
+
 Strategic Campaign AI - v0.3.3
 ==============================
 

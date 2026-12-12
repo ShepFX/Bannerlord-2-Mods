@@ -132,7 +132,6 @@ public sealed class CompanionDefenseBehavior : CampaignBehaviorBase
             return;
         }
 
-        party.SetPartyObjective(MobileParty.PartyObjective.Defensive);
         party.SetMoveDefendSettlement(target, true, MobileParty.NavigationType.Default);
         party.Ai.SetDoNotMakeNewDecisions(true);
         party.Ai.DisableForHours(24);

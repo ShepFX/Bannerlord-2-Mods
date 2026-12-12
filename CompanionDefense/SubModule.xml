@@ -2,14 +2,14 @@
 <Module>
   <Name value="Companion Defense"/>
   <Id value="CompanionDefense"/>
-  <Version value="v0.1.0"/>
+  <Version value="v0.1.1"/>
   <ModuleCategory value="Singleplayer"/>
   <ModuleType value="Community"/>
   <DependedModules>
-    <DependedModule Id="Native" DependentVersion="v1.3.15" Optional="false"/>
-    <DependedModule Id="SandBoxCore" DependentVersion="v1.3.15" Optional="false"/>
-    <DependedModule Id="Sandbox" DependentVersion="v1.3.15" Optional="false"/>
-    <DependedModule Id="StoryMode" DependentVersion="v1.3.15" Optional="true"/>
+    <DependedModule Id="Native" DependentVersion="v1.5.7" Optional="false"/>
+    <DependedModule Id="SandBoxCore" DependentVersion="v1.5.7" Optional="false"/>
+    <DependedModule Id="Sandbox" DependentVersion="v1.5.7" Optional="false"/>
+    <DependedModule Id="StoryMode" DependentVersion="v1.5.7" Optional="true"/>
   </DependedModules>
   <SubModules>
     <SubModule>

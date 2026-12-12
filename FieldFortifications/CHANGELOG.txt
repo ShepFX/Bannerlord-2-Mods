@@ -1,3 +1,6 @@
+v1.4.1
+- Updated for Bannerlord v1.5.7. No gameplay changes.
+
 v1.4.0
 - Defending lords now fortify against you. Attack a lord holding ground in the field and he digs in: his Engineering decides what his men can build, his purse how much of it, obstacles first. His barricades stop your men and impale your horses, and his archers crew his engines.
 - Your scouts report what he has built before you commit, in the fortify menu and its tooltip.

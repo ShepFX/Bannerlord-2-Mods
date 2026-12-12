@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1
+
+Updated for Bannerlord v1.5.7. No gameplay changes; existing saves are safe. The v1.3.15 build is unchanged.
+
 ## v1.0.0
 
 First release, for Bannerlord v1.4.7 and later, with a separate build for v1.3.15.

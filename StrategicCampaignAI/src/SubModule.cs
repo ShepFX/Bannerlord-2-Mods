@@ -23,7 +23,7 @@ public sealed class SubModule : MBSubModuleBase
             // model) as BaseModel, so ours wrap it rather than replace it.
             campaignStarter.AddModel<TargetScoreCalculatingModel>(new StrategicTargetScoreModel());
             campaignStarter.AddModel<ArmyManagementCalculationModel>(new StrategicArmyManagementModel());
-            campaignStarter.AddModel<SettlementGarrisonModel>(new StrategicGarrisonModel());
+            campaignStarter.AddModel<PartySizeLimitModel>(new StrategicGarrisonSizeModel());
             campaignStarter.AddModel<MobilePartyAIModel>(new StrategicPartyAIModel());
             campaignStarter.AddBehavior(new StrategicCampaignAIBehavior());
         }

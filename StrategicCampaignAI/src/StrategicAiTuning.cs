@@ -162,7 +162,7 @@ internal static class StrategicAiTuning
     public static float UrgentDefenseLatchHours = 24f;
 
     // ------------------------------------------------------------ garrisoning
-    /// <summary>Extra troops an AI lord will leave to a dangerously weak garrison.</summary>
+    /// <summary>Extra garrison size limit for a threatened, dangerously weak AI fief (lords passing through fill it).</summary>
     public static int GarrisonReinforcementBonus = 18;
 
     // -------------------------------------------------- raid and consolidation
