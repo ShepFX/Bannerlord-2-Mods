@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Edit, save, then reload your campaign. -->
+<Settings>
+  <!-- Adds "Test scenarios" to the menu of every town, castle and village. For testing only. -->
+  <TestScenarios>false</TestScenarios>
+
+  <!-- Lords in the same town or castle count as witnesses, as well as those in your army. -->
+  <SettlementLordsWitness>true</SettlementLordsWitness>
+  <!-- Other lords you hold captive count as witnesses too. -->
+  <PrisonersWitness>false</PrisonersWitness>
+  <!-- When the victim's family finds out, also lose relation with every clan friendly to them (normal game behaviour). -->
+  <FeudAngersWholeMap>false</FeudAngersWholeMap>
+  <!-- Presenting a head to the wrong person can start a war. -->
+  <AllowWar>true</AllowWar>
+  <!-- Rulers always go to war over their own. This is the chance (0 to 1) that a clan leader who is not the ruler drags their kingdom into one over family. -->
+  <KinClanLeaderWarChance>0.5</KinClanLeaderWarChance>
+  <!-- Relation lost with an ordinary witness. Merciful and honourable lords mind more, cruel ones not at all. -->
+  <WitnessBaseDisapproval>5</WitnessBaseDisapproval>
+  <!-- Scales every relation change from presenting a head. -->
+  <RelationMultiplier>1.0</RelationMultiplier>
+
+  <!-- Chance each day that a kingdom at war puts a price on an enemy lord. One bounty per kingdom at a time. 0 turns bounties off. -->
+  <BountyDailyChance>0.02</BountyDailyChance>
+  <!-- Base rewards: 50000 for a lord, 100000 for a clan leader, 200000 for a ruler. -->
+  <BountyRewardMultiplier>1.0</BountyRewardMultiplier>
+
+  <!-- Chance each day that a secret execution reaches the victim's family, from 2 to 12 weeks after it.
+       Doubled if you were holding other captives who saw it. 0.004 works out at roughly 1 in 4 overall. 0 turns rumours off. -->
+  <RumourDailyChance>0.004</RumourDailyChance>
+
+  <!-- A head on your walls: how many days it lasts, and what it does to the town each day. -->
+  <SpikeDays>30</SpikeDays>
+  <SpikeSecurity>1.5</SpikeSecurity>
+  <SpikeLoyalty>-1.0</SpikeLoyalty>
+
+  <!-- Explain executions, rumours and new titles in a panel you close yourself. false: short messages in the corner instead. -->
+  <EventPanels>true</EventPanels>
+  <!-- Captives have last words: they may curse you, beg, offer a ransom or trade a secret for their life. -->
+  <LastWords>true</LastWords>
+  <!-- Party morale lost when you execute somebody who cursed you. -->
+  <CurseMorale>5</CurseMorale>
+  <!-- Adds "Hold a public execution" to your own towns and castles when you have a lord to execute. -->
+  <PublicExecutions>true</PublicExecutions>
+  <!-- Battanians, Sturgians, Nords and Khuzaits mind heads less than most. The Empire and above all Vlandia mind more. -->
+  <CultureReactions>true</CultureReactions>
+  <!-- How many executions people must know about before you are called the Headsman, and then the Butcher. 0 turns a title off. -->
+  <HeadsmanAt>3</HeadsmanAt>
+  <ButcherAt>8</ButcherAt>
+</Settings>

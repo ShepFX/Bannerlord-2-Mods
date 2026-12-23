@@ -22,6 +22,7 @@ on:
           - CompanionHotswap
           - DuelCompanions
           - FieldFortifications
+          - HeadsWillRoll
           - LoadoutPresets
           - ManorLord
           - MovingDismount
