@@ -11,6 +11,7 @@
   "MovingDismount": { "mod_id": "13632226208610", "file_id": "7398662", "page": 11106, "legacy_file": 59171 },
   "ReserveSliderLimit": { "mod_id": "13632226208525", "file_id": "7372499", "page": 11021, "legacy_file": 68533 },
   "RoyalHeirStart": { "mod_id": "13632226208586", "file_id": "7391231", "page": 11082, "legacy_file": 58759 },
+  "ShepsRoguery": { "mod_id": "13632226213377", "file_id": "8679747", "page": 15873 },
   "StrategicCampaignAI": { "mod_id": "13632226208944", "file_id": "7481150", "page": 11440, "legacy_file": 69544 },
   "TroopHealthBars": { "mod_id": "13632226208591", "file_id": "7392365", "page": 11087, "legacy_file": 61522 },
   "WeaponDurability": { "mod_id": "13632226208990", "file_id": "7492982", "page": 11486, "legacy_file": 62744 }

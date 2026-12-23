@@ -28,6 +28,7 @@ on:
           - MovingDismount
           - ReserveSliderLimit
           - RoyalHeirStart
+          - ShepsRoguery
           - StrategicCampaignAI
           - TroopHealthBars
           - WeaponDurability
