@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Tools and stolen goods. They are worth 1 denar on purpose: honest merchants pay next to nothing for them, and only a
+  thieves' den knows better. Prices are in Rules.cs and Shop.cs.
+  They are "books" because that is the one item type the inventory shows under Miscellaneous without the game also putting
+  it into trade rumours, bandit loot and market talk.
+-->
+<Items>
+  <Item id="sr_lockpicks" name="{=sr_item_lockpicks}Lockpicks" mesh="kitchen_hook" is_merchandise="false" value="1" weight="0.1" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_poison" name="{=sr_item_poison}Poison" mesh="bd_flask_sturgia_a" is_merchandise="false" value="1" weight="0.2" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_papers" name="{=sr_item_papers}Forged Papers" mesh="lib_scroll_a" is_merchandise="false" value="1" weight="0.1" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_rope" name="{=sr_item_rope}Rope and Hook" mesh="grappling_hook" is_merchandise="false" value="1" weight="3" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_spoons" name="{=sr_item_spoons}Stolen Silver Spoon" mesh="kitchen_spoon" is_merchandise="false" value="1" weight="0.1" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_goblets" name="{=sr_item_goblets}Stolen Goblet" mesh="bd_goblet_sturgia_a" is_merchandise="false" value="1" weight="0.5" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_jewels" name="{=sr_item_jewels}Stolen Jewellery" mesh="bd_sturgia_statue" is_merchandise="false" value="1" weight="1" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <!-- Blank crates. The mod writes on them where they go and what they bring. -->
+  <Item id="sr_crate_1" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_2" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_3" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_4" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_5" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_6" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_7" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_8" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_9" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_10" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_11" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_12" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_13" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_14" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_15" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="sr_crate_16" name="{=sr_item_crate}Smuggled crate" mesh="crate_a" is_merchandise="false" value="1" weight="30" appearance="0.1" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+</Items>

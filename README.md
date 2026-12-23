@@ -15,6 +15,7 @@ Each folder is a separate Bannerlord module:
 - `MovingDismount` - lets the player attempt to dismount from a moving horse, with speed-scaled stumble and hard-fall damage.
 - `ReserveSliderLimit` - raises the settlement reserve slider from 10,000 to 100,000. Requires Bannerlord Harmony.
 - `RoyalHeirStart` - lets a new Sandbox character claim a kingdom as a lost royal heir with faction-specific starting bonuses.
+- `ShepsRoguery` - a life of crime: live stealth missions in streets, castles, great halls, vaults and villages with changing guards and surprises, a thieves' den in every town with contracts, tools, a fence and smuggling on the game's own trade screen, street jobs, informants, blackmail and bounty hunters. Rise from Nobody to Prince of Thieves. Works with Heads Will Roll. Odds, rewards and guards tunable in `ModuleData/settings.xml`. No Harmony required.
 - `StrategicCampaignAI` - gives kingdom AI direction on the campaign map: frontline-aware objectives, war goals and exhaustion, army roles, siege judgement, raid response, garrison support, interception, and save-persistent strategic memory. Built on Bannerlord's own campaign AI models; no Harmony required.
 - `TroopHealthBars` - adds compact battle HUD bars showing surviving infantry, archers, and mounted troops as percentages, with optional MCM settings for position, colours, opacity, percentages, and category toggles.
 

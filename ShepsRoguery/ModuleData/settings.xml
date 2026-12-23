@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Edit, save, then reload your campaign. -->
+<Settings>
+  <!-- Adds "Test scenarios" to the menu of every town, castle and village. For testing only. -->
+  <TestScenarios>false</TestScenarios>
+
+  <!-- Added to every chance in the mod, in percent. 10 is easier, -10 is harder. -->
+  <OddsBonus>0</OddsBonus>
+  <!-- Scales the money, loot and pay from every job. -->
+  <RewardMultiplier>1.0</RewardMultiplier>
+  <!-- Scales how much attention your jobs attract, and how fast a place calms down (heat runs from 0 to 100). -->
+  <HeatPerJob>1.0</HeatPerJob>
+  <HeatLostPerDay>2</HeatLostPerDay>
+
+  <!-- Night jobs are played live, sneaking past real guards. false: they are always settled by chance. -->
+  <LiveMissions>true</LiveMissions>
+  <!-- Guards on patrol in a live job. The game uses 8 for a prison break. -->
+  <MissionGuards>8</MissionGuards>
+  <!-- How many seconds an alarm may last before a live job fails. -->
+  <AlarmSeconds>15</AlarmSeconds>
+
+  <!-- Encounters on the road, and the chance of one each day (0.12 is about one every eight days). -->
+  <RoadEvents>true</RoadEvents>
+  <RoadEventDailyChance>0.12</RoadEventDailyChance>
+  <!-- When a place is hunting for you, bounty hunters may come looking. -->
+  <BountyHunters>true</BountyHunters>
+
+  <!-- Explain what happened in a panel you close yourself. false: short messages in the corner instead. -->
+  <EventPanels>true</EventPanels>
+</Settings>
