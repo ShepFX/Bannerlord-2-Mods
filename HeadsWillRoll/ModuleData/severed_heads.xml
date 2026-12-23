@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Blank slots. The mod renames one to "Severed Head of ..." each time you take a head. -->
+<Items>
+  <Item id="hwr_severed_head_001" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_002" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_003" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_004" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_005" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_006" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_007" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_008" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_009" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_010" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_011" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_012" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_013" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_014" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_015" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_016" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_017" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_018" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_019" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_020" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_021" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_022" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_023" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_024" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_025" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_026" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_027" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_028" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_029" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_030" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_031" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_032" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_033" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_034" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_035" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_036" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_037" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_038" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_039" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_040" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_041" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_042" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_043" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_044" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_045" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_046" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_047" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_048" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_049" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_050" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_051" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_052" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_053" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_054" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_055" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_056" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_057" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_058" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_059" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_060" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_061" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_062" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_063" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_064" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_065" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_066" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_067" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_068" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_069" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_070" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_071" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_072" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_073" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_074" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_075" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_076" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_077" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_078" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_079" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_080" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_081" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_082" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_083" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_084" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_085" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_086" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_087" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_088" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_089" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_090" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_091" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_092" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_093" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_094" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_095" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_096" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_097" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_098" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_099" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="hwr_severed_head_100" name="{=hwr_blank}Severed Head" mesh="bd_sack_a" is_merchandise="false" value="1" weight="5" appearance="0.1">
+    <Flags Civilian="true" />
+  </Item>
+</Items>
