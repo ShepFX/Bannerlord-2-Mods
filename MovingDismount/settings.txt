@@ -1,0 +1,13 @@
+# Moving Dismount settings. Read each time a battle or scene starts. Delete a line to use its default.
+
+# 1 = play the jump, roll and tumble. 0 = the plain slide of earlier versions.
+animations=1
+
+# Horse speed, in metres per second, from which you roll. Below it you jump off and land on your feet.
+roll_speed=4
+
+# Horse speed from which you are going far too fast: you are thrown, tumble and end up flat on your back.
+tumble_speed=13
+
+# 1 = write Modules/MovingDismount/debug.txt with details of each animation. Errors are always written there.
+debug=0

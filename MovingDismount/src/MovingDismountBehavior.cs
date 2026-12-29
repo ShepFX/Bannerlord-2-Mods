@@ -13,9 +13,12 @@ public sealed class MovingDismountBehavior : MissionBehavior
     private const float HardFallSpeed = 13f;
     private const float MaxForcedDismountSpeed = 100f;
     private const float DismountSlideDuration = 0.32f;
+    private const float NativeDismountTime = 1.5f;
 
     private static readonly MethodInfo? SetMountAgentMethod = GetPrivateAgentMethod("SetMountAgent");
     private static readonly MethodInfo? OnDismountMethod = GetPrivateAgentMethod("OnDismount");
+
+    private readonly DismountAnimator _animator = new();
 
     private Agent? _pendingDismountAgent;
     private Agent? _pendingMountAgent;
@@ -40,6 +43,12 @@ public sealed class MovingDismountBehavior : MissionBehavior
         base.OnMissionTick(dt);
 
         Agent? player = Agent.Main;
+        if (_animator.IsPlaying)
+        {
+            TickAnimation(player);
+            return;
+        }
+
         if (TryContinueDismountSlide(player))
         {
             return;
@@ -154,8 +163,18 @@ public sealed class MovingDismountBehavior : MissionBehavior
             return;
         }
 
+        // A horse that stands still lets the game play its own dismount. Give it time to finish.
+        if (now < _forceDismountTime + NativeDismountTime &&
+            player.GetCurrentActionType(0) == Agent.ActionCodeType.Dismount)
+        {
+            return;
+        }
+
         Agent mount = _pendingMountAgent;
         float speed = _pendingSpeed;
+        Vec2 direction = GetDismountDirection(player, mount);
+        Vec3 landing = GetDismountLandingPosition(player, mount);
+        float seatHeight = MeasureSeatHeight(player);
 
         ClearPendingDismount();
 
@@ -166,7 +185,74 @@ public sealed class MovingDismountBehavior : MissionBehavior
 
         SetMountAgentMethod.Invoke(player, new object?[] { null });
         OnDismountMethod.Invoke(player, new object[] { mount });
-        StartDismountSlide(player, GetDismountLandingPosition(player, mount), speed);
+        if (!TryStartAnimation(player, direction, speed, seatHeight))
+        {
+            StartDismountSlide(player, landing, speed);
+        }
+    }
+
+    private static float MeasureSeatHeight(Agent player)
+    {
+        try
+        {
+            return DismountAnimator.MeasureSeatHeight(player);
+        }
+        catch (Exception ex)
+        {
+            DismountLog.Error("seat height", ex);
+            return 1.5f;
+        }
+    }
+
+    private bool TryStartAnimation(Agent player, Vec2 direction, float speed, float seatHeight)
+    {
+        DismountSettings settings = DismountSettings.Current;
+        if (!settings.Animations)
+        {
+            return false;
+        }
+
+        DismountClip clip;
+        float distance;
+        if (speed >= settings.TumbleSpeed)
+        {
+            clip = DismountClip.Tumble;
+            distance = MBMath.ClampFloat(speed * 0.45f, 4.5f, 9f);
+        }
+        else if (speed >= settings.RollSpeed)
+        {
+            clip = DismountClip.Roll;
+            distance = MBMath.ClampFloat(1.9f + (speed * 0.28f), 2.8f, 5.5f);
+        }
+        else
+        {
+            clip = DismountClip.JumpOff;
+            distance = speed * 0.4f;
+        }
+
+        return _animator.TryStart(player, clip, direction, distance, seatHeight, () => ApplyLandingConsequence(player, speed));
+    }
+
+    private void TickAnimation(Agent? player)
+    {
+        if (_animator.Tick())
+        {
+            return;
+        }
+
+        // A tumble ends in the game's own get-up, which must be left to finish.
+        if (player != null && player.IsActive() && player.MountAgent == null && !_animator.GameTookOver)
+        {
+            _unlockAgent = player;
+            _unlockTime = 0f;
+            TryUnlockForcedDismount(player);
+        }
+    }
+
+    protected override void OnEndMission()
+    {
+        _animator.Abandon();
+        base.OnEndMission();
     }
 
     private void StartDismountSlide(Agent agent, Vec3 endPosition, float speed)
@@ -256,6 +342,17 @@ public sealed class MovingDismountBehavior : MissionBehavior
     private static Vec3 GetDismountLandingPosition(Agent rider, Agent mount)
     {
         Vec3 position = mount.Position;
+        Vec2 direction = GetDismountDirection(rider, mount);
+        Vec2 left = new(-direction.y, direction.x);
+        position.x += left.x * 1.15f;
+        position.y += left.y * 1.15f;
+        position.z += 0.1f;
+
+        return position;
+    }
+
+    private static Vec2 GetDismountDirection(Agent rider, Agent mount)
+    {
         Vec3 forward = mount.GetAverageRealGlobalVelocity();
 
         if (forward.AsVec2.Length < 0.1f)
@@ -269,12 +366,7 @@ public sealed class MovingDismountBehavior : MissionBehavior
             direction = new Vec2(0f, 1f);
         }
 
-        Vec2 left = new(-direction.y, direction.x);
-        position.x += left.x * 1.15f;
-        position.y += left.y * 1.15f;
-        position.z += 0.1f;
-
-        return position;
+        return direction;
     }
 
     private static Vec3 Lerp(Vec3 from, Vec3 to, float amount)
@@ -311,7 +403,10 @@ public sealed class MovingDismountBehavior : MissionBehavior
             agent.SetCurrentActionSpeed(1, 0.35f);
         }
 
-        InformationManager.DisplayMessage(new InformationMessage(GetLandingMessage(speed)));
+        if (speed >= StumbleSpeed)
+        {
+            InformationManager.DisplayMessage(new InformationMessage(GetLandingMessage(speed)));
+        }
     }
 
     private static float CalculateFallDamage(float speed)
@@ -343,10 +438,10 @@ public sealed class MovingDismountBehavior : MissionBehavior
 
         if (speed >= FallSpeed)
         {
-            return "You stumble after dismounting at speed.";
+            return "You roll hard after dismounting at speed.";
         }
 
-        return "You stumble after dismounting from the moving horse.";
+        return "You roll out of the saddle.";
     }
 
     private static MethodInfo? GetPrivateAgentMethod(string name)
