@@ -4,7 +4,7 @@
 animations=1
 
 # Horse speed, in metres per second, from which you roll. Below it you jump off and land on your feet.
-roll_speed=4
+roll_speed=7
 
 # Horse speed from which you are going far too fast: you are thrown, tumble and end up flat on your back.
 tumble_speed=13

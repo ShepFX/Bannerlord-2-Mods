@@ -45,7 +45,7 @@ public sealed class MovingDismountBehavior : MissionBehavior
         Agent? player = Agent.Main;
         if (_animator.IsPlaying)
         {
-            TickAnimation(player);
+            TickAnimation(player, dt);
             return;
         }
 
@@ -174,7 +174,8 @@ public sealed class MovingDismountBehavior : MissionBehavior
         float speed = _pendingSpeed;
         Vec2 direction = GetDismountDirection(player, mount);
         Vec3 landing = GetDismountLandingPosition(player, mount);
-        float seatHeight = MeasureSeatHeight(player);
+        DismountLog.Debug($"dismount at {speed:0.0} m/s");
+        SaddleState? saddle = DismountSettings.Current.Animations ? DismountAnimator.ReadSaddle(player) : null;
 
         ClearPendingDismount();
 
@@ -185,33 +186,15 @@ public sealed class MovingDismountBehavior : MissionBehavior
 
         SetMountAgentMethod.Invoke(player, new object?[] { null });
         OnDismountMethod.Invoke(player, new object[] { mount });
-        if (!TryStartAnimation(player, direction, speed, seatHeight))
+        if (saddle == null || !TryStartAnimation(player, direction, speed, saddle))
         {
             StartDismountSlide(player, landing, speed);
         }
     }
 
-    private static float MeasureSeatHeight(Agent player)
-    {
-        try
-        {
-            return DismountAnimator.MeasureSeatHeight(player);
-        }
-        catch (Exception ex)
-        {
-            DismountLog.Error("seat height", ex);
-            return 1.5f;
-        }
-    }
-
-    private bool TryStartAnimation(Agent player, Vec2 direction, float speed, float seatHeight)
+    private bool TryStartAnimation(Agent player, Vec2 direction, float speed, SaddleState saddle)
     {
         DismountSettings settings = DismountSettings.Current;
-        if (!settings.Animations)
-        {
-            return false;
-        }
-
         DismountClip clip;
         float distance;
         if (speed >= settings.TumbleSpeed)
@@ -230,12 +213,12 @@ public sealed class MovingDismountBehavior : MissionBehavior
             distance = speed * 0.4f;
         }
 
-        return _animator.TryStart(player, clip, direction, distance, seatHeight, () => ApplyLandingConsequence(player, speed));
+        return _animator.TryStart(player, clip, direction, distance, saddle, () => ApplyLandingConsequence(player, speed));
     }
 
-    private void TickAnimation(Agent? player)
+    private void TickAnimation(Agent? player, float dt)
     {
-        if (_animator.Tick())
+        if (_animator.Tick(dt))
         {
             return;
         }
@@ -438,10 +421,12 @@ public sealed class MovingDismountBehavior : MissionBehavior
 
         if (speed >= FallSpeed)
         {
-            return "You roll hard after dismounting at speed.";
+            return "You stumble after dismounting at speed.";
         }
 
-        return "You roll out of the saddle.";
+        return speed >= DismountSettings.Current.RollSpeed
+            ? "You roll out of the saddle."
+            : "You land hard after dismounting from the moving horse.";
     }
 
     private static MethodInfo? GetPrivateAgentMethod(string name)

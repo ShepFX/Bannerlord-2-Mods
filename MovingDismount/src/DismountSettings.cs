@@ -9,7 +9,7 @@ namespace MovingDismount;
 internal sealed class DismountSettings
 {
     public bool Animations = true;
-    public float RollSpeed = 4f;
+    public float RollSpeed = 7f;
     public float TumbleSpeed = 13f;
     public bool Debug;
 
