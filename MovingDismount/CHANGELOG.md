@@ -10,7 +10,8 @@ Getting off a moving horse is now animated:
   your back and have to get up.
 
 You now carry on in the direction you were riding instead of stopping dead, and walls, drops and the edge of the
-battlefield stop you. In first person the camera steps back while you jump, roll or tumble. On a horse that stands still, the game's own dismount animation is left to finish.
+battlefield stop you. In first person the camera steps back while you jump, roll or tumble. On a horse that stands
+still you get the game's normal dismount.
 
 The speeds are set in the new `settings.txt`, which can also turn the animations off. Damage is unchanged. No Harmony
 required.

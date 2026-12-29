@@ -7,7 +7,8 @@ animations=1
 roll_speed=7
 
 # Horse speed from which you are going far too fast: you are thrown, tumble and end up flat on your back.
-tumble_speed=13
+# A decent riding horse gets there at full gallop (about 10 to 11), a poor one (about 8) never does.
+tumble_speed=9.5
 
 # 1 = write Modules/MovingDismount/debug.txt with details of each animation. Errors are always written there.
 debug=0

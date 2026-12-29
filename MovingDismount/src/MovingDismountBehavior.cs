@@ -13,7 +13,7 @@ public sealed class MovingDismountBehavior : MissionBehavior
     private const float HardFallSpeed = 13f;
     private const float MaxForcedDismountSpeed = 100f;
     private const float DismountSlideDuration = 0.32f;
-    private const float NativeDismountTime = 1.5f;
+    private const float MovingSpeed = 1f;
 
     private static readonly MethodInfo? SetMountAgentMethod = GetPrivateAgentMethod("SetMountAgent");
     private static readonly MethodInfo? OnDismountMethod = GetPrivateAgentMethod("OnDismount");
@@ -85,9 +85,17 @@ public sealed class MovingDismountBehavior : MissionBehavior
             return;
         }
 
+        float speed = GetHorizontalSpeed(mount);
+        if (speed < MovingSpeed)
+        {
+            // The horse stands still, so the game's own dismount works. Stay out of its way entirely.
+            DismountLog.Debug($"left to the game at {speed:0.0} m/s");
+            return;
+        }
+
         _pendingDismountAgent = player;
         _pendingMountAgent = mount;
-        _pendingSpeed = GetHorizontalSpeed(mount);
+        _pendingSpeed = speed;
         _forceDismountTime = now + 0.18f;
         _nextDismountRequestTime = now + 0.08f;
 
@@ -163,18 +171,11 @@ public sealed class MovingDismountBehavior : MissionBehavior
             return;
         }
 
-        // A horse that stands still lets the game play its own dismount. Give it time to finish.
-        if (now < _forceDismountTime + NativeDismountTime &&
-            player.GetCurrentActionType(0) == Agent.ActionCodeType.Dismount)
-        {
-            return;
-        }
-
         Agent mount = _pendingMountAgent;
         float speed = _pendingSpeed;
         Vec2 direction = GetDismountDirection(player, mount);
         Vec3 landing = GetDismountLandingPosition(player, mount);
-        DismountLog.Debug($"dismount at {speed:0.0} m/s");
+        DismountClip clip = ChooseClip(mount, speed);
         SaddleState? saddle = DismountSettings.Current.Animations ? DismountAnimator.ReadSaddle(player) : null;
 
         ClearPendingDismount();
@@ -186,34 +187,39 @@ public sealed class MovingDismountBehavior : MissionBehavior
 
         SetMountAgentMethod.Invoke(player, new object?[] { null });
         OnDismountMethod.Invoke(player, new object[] { mount });
-        if (saddle == null || !TryStartAnimation(player, direction, speed, saddle))
+        if (saddle == null || !TryStartAnimation(player, clip, direction, speed, saddle))
         {
             StartDismountSlide(player, landing, speed);
         }
     }
 
-    private bool TryStartAnimation(Agent player, Vec2 direction, float speed, SaddleState saddle)
+    private bool TryStartAnimation(Agent player, DismountClip clip, Vec2 direction, float speed, SaddleState saddle)
     {
-        DismountSettings settings = DismountSettings.Current;
-        DismountClip clip;
         float distance;
-        if (speed >= settings.TumbleSpeed)
+        if (clip == DismountClip.Tumble)
         {
-            clip = DismountClip.Tumble;
             distance = MBMath.ClampFloat(speed * 0.45f, 4.5f, 9f);
         }
-        else if (speed >= settings.RollSpeed)
+        else if (clip == DismountClip.Roll)
         {
-            clip = DismountClip.Roll;
             distance = MBMath.ClampFloat(1.9f + (speed * 0.28f), 2.8f, 5.5f);
         }
         else
         {
-            clip = DismountClip.JumpOff;
             distance = speed * 0.4f;
         }
 
-        return _animator.TryStart(player, clip, direction, distance, saddle, () => ApplyLandingConsequence(player, speed));
+        return _animator.TryStart(player, clip, direction, distance, saddle, () => ApplyLandingConsequence(player, speed, clip));
+    }
+
+    private static DismountClip ChooseClip(Agent mount, float speed)
+    {
+        DismountSettings settings = DismountSettings.Current;
+        DismountClip clip = speed >= settings.TumbleSpeed ? DismountClip.Tumble
+            : speed >= settings.RollSpeed ? DismountClip.Roll
+            : DismountClip.JumpOff;
+        DismountLog.Debug($"dismount at {speed:0.0} m/s, horse's top speed {mount.GetMaximumForwardUnlimitedSpeed():0.0}");
+        return clip;
     }
 
     private void TickAnimation(Agent? player, float dt)
@@ -361,7 +367,7 @@ public sealed class MovingDismountBehavior : MissionBehavior
             from.w + ((to.w - from.w) * amount));
     }
 
-    private void ApplyLandingConsequence(Agent agent, float speed)
+    private void ApplyLandingConsequence(Agent agent, float speed, DismountClip? clip = null)
     {
         float now = Mission.Current?.CurrentTime ?? 0f;
         if (now - _lastDamageTime < 0.25f)
@@ -388,7 +394,7 @@ public sealed class MovingDismountBehavior : MissionBehavior
 
         if (speed >= StumbleSpeed)
         {
-            InformationManager.DisplayMessage(new InformationMessage(GetLandingMessage(speed)));
+            InformationManager.DisplayMessage(new InformationMessage(GetLandingMessage(speed, clip)));
         }
     }
 
@@ -412,19 +418,19 @@ public sealed class MovingDismountBehavior : MissionBehavior
         return 40f + (Math.Min(speed, MaxForcedDismountSpeed) - HardFallSpeed) * 4f;
     }
 
-    private static string GetLandingMessage(float speed)
+    private static string GetLandingMessage(float speed, DismountClip? clip)
     {
-        if (speed >= HardFallSpeed)
+        if (speed >= HardFallSpeed || clip == DismountClip.Tumble)
         {
             return "You hit the ground hard after jumping from the saddle.";
         }
 
-        if (speed >= FallSpeed)
+        if (speed >= FallSpeed && clip == null)
         {
             return "You stumble after dismounting at speed.";
         }
 
-        return speed >= DismountSettings.Current.RollSpeed
+        return clip == DismountClip.Roll
             ? "You roll out of the saddle."
             : "You land hard after dismounting from the moving horse.";
     }

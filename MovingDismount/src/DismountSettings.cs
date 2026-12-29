@@ -10,7 +10,7 @@ internal sealed class DismountSettings
 {
     public bool Animations = true;
     public float RollSpeed = 7f;
-    public float TumbleSpeed = 13f;
+    public float TumbleSpeed = 9.5f;
     public bool Debug;
 
     public static DismountSettings Current { get; private set; } = new();
